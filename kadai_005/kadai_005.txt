@@ -1,0 +1,14 @@
+PS C:\Users\凱吏\Desktop\github-basic-kadai\git_challenge> git init
+Initialized empty Git repository in C:/Users/凱吏/Desktop/github-basic-kadai/git_challenge/.git/
+PS C:\Users\凱吏\Desktop\github-basic-kadai\git_challenge> git add hello_world.txt
+PS C:\Users\凱吏\Desktop\github-basic-kadai\git_challenge> git commit -m "initial commit" 
+[master (root-commit) 1f95682] initial commit
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 hello_world.txt
+PS C:\Users\凱吏\Desktop\github-basic-kadai\git_challenge> git add hello_world.txt       
+PS C:\Users\凱吏\Desktop\github-basic-kadai\git_challenge> git commit -m "hello_world.txtに１行追加"
+[master b3f6a52] hello_world.txtに１行追加
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+PS C:\Users\凱吏\Desktop\github-basic-kadai\git_challenge> git log --oneline
+b3f6a52 (HEAD -> master) hello_world.txtに１行追加
+1f95682 initial commit
